@@ -1,40 +1,40 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "forecast": {
-  "2026-12-03": {
-   "high": 56,
-   "rain_prob": 2,
-   "short": "Mostly Cloudy"
-  },
   "2026-12-04": {
-   "high": 58,
-   "rain_prob": 82,
-   "short": "Light Rain"
+   "high": 57,
+   "rain_prob": 52,
+   "short": "Chance Light Rain"
   },
   "2026-12-05": {
    "high": 54,
-   "rain_prob": 24,
-   "short": "Slight Chance Light Rain"
+   "rain_prob": 19,
+   "short": "Mostly Cloudy then Slight Chance Light Rain"
   },
   "2026-12-06": {
-   "high": 56,
-   "rain_prob": 94,
-   "short": "Cloudy then Light Rain"
+   "high": 61,
+   "rain_prob": 99,
+   "short": "Rain"
   },
   "2026-12-07": {
-   "high": 47,
-   "rain_prob": 78,
-   "short": "Light Rain"
+   "high": 43,
+   "rain_prob": 54,
+   "short": "Chance Light Rain then Partly Sunny"
   },
   "2026-12-08": {
-   "high": 42,
-   "rain_prob": 2,
-   "short": "Mostly Sunny"
+   "high": 43,
+   "rain_prob": 0,
+   "short": "Sunny"
   },
   "2026-12-09": {
-   "high": 43,
-   "rain_prob": 17,
+   "high": 44,
+   "rain_prob": 11,
    "short": "Mostly Sunny"
+  },
+  "2026-12-10": {
+   "high": 44,
+   "rain_prob": 22,
+   "short": "Slight Chance Light Rain"
   }
  }
 }
