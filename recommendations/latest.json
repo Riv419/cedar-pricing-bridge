@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-08T22:23:53.432953Z",
- "run_date": "2026-12-08",
+ "generated_at_utc": "2026-12-11T04:24:10.627966Z",
+ "run_date": "2026-12-10",
  "horizon_days": 90,
  "floor": 109,
  "ceiling": 289,
@@ -14,7 +14,7 @@
  "events_on_calendar": 0,
  "notes": [
   "No new competitor sample today; using stored samples where still fresh.",
-  "Events list is 23 days old \u2014 ignored until a fresh search lands."
+  "Events list is 25 days old \u2014 ignored until a fresh search lands."
  ],
  "counts": {
   "changes": 0,
@@ -22,8 +22,6 @@
   "dates_skipped_no_comps": 90
  },
  "skipped_dates": {
-  "2026-12-08": "no fresh competitor sample within window",
-  "2026-12-09": "no fresh competitor sample within window",
   "2026-12-10": "no fresh competitor sample within window",
   "2026-12-11": "no fresh competitor sample within window",
   "2026-12-12": "no fresh competitor sample within window",
@@ -111,45 +109,11 @@
   "2027-03-04": "no fresh competitor sample within window",
   "2027-03-05": "no fresh competitor sample within window",
   "2027-03-06": "no fresh competitor sample within window",
-  "2027-03-07": "no fresh competitor sample within window"
+  "2027-03-07": "no fresh competitor sample within window",
+  "2027-03-08": "no fresh competitor sample within window",
+  "2027-03-09": "no fresh competitor sample within window"
  },
  "date_info": {
-  "2026-12-08": {
-   "ref": null,
-   "comp": {
-    "kind": "none",
-    "reason": "no fresh competitor sample within window"
-   },
-   "occ": {
-    "booked": 5,
-    "capacity": 9,
-    "rate": 0.5555555555555556
-   },
-   "wx": {
-    "high": 44,
-    "rain_prob": 0,
-    "short": "Mostly Sunny"
-   },
-   "event": null
-  },
-  "2026-12-09": {
-   "ref": null,
-   "comp": {
-    "kind": "none",
-    "reason": "no fresh competitor sample within window"
-   },
-   "occ": {
-    "booked": 4,
-    "capacity": 9,
-    "rate": 0.4444444444444444
-   },
-   "wx": {
-    "high": 45,
-    "rain_prob": 1,
-    "short": "Mostly Sunny"
-   },
-   "event": null
-  },
   "2026-12-10": {
    "ref": null,
    "comp": {
@@ -158,13 +122,13 @@
    },
    "occ": {
     "booked": 4,
-    "capacity": 9,
-    "rate": 0.4444444444444444
+    "capacity": 8,
+    "rate": 0.5
    },
    "wx": {
-    "high": 45,
-    "rain_prob": 41,
-    "short": "Partly Sunny then Chance Light Rain"
+    "high": 38,
+    "rain_prob": 55,
+    "short": "Cloudy then Rain Showers Likely"
    },
    "event": null
   },
@@ -176,13 +140,13 @@
    },
    "occ": {
     "booked": 4,
-    "capacity": 9,
-    "rate": 0.4444444444444444
+    "capacity": 8,
+    "rate": 0.5
    },
    "wx": {
-    "high": 41,
-    "rain_prob": 41,
-    "short": "Chance Light Rain then Partly Sunny"
+    "high": 40,
+    "rain_prob": 23,
+    "short": "Slight Chance Rain Showers then Mostly Cloudy"
    },
    "event": null
   },
@@ -194,12 +158,12 @@
    },
    "occ": {
     "booked": 4,
-    "capacity": 9,
-    "rate": 0.4444444444444444
+    "capacity": 8,
+    "rate": 0.5
    },
    "wx": {
-    "high": 49,
-    "rain_prob": 12,
+    "high": 50,
+    "rain_prob": 29,
     "short": "Sunny"
    },
    "event": null
@@ -212,12 +176,12 @@
    },
    "occ": {
     "booked": 4,
-    "capacity": 9,
-    "rate": 0.4444444444444444
+    "capacity": 8,
+    "rate": 0.5
    },
    "wx": {
-    "high": 49,
-    "rain_prob": 84,
+    "high": 48,
+    "rain_prob": 92,
     "short": "Light Rain"
    },
    "event": null
@@ -234,8 +198,8 @@
     "rate": 0.4444444444444444
    },
    "wx": {
-    "high": 46,
-    "rain_prob": 78,
+    "high": 47,
+    "rain_prob": 92,
     "short": "Light Rain"
    },
    "event": null
@@ -251,7 +215,11 @@
     "capacity": 9,
     "rate": 0.4444444444444444
    },
-   "wx": null,
+   "wx": {
+    "high": 38,
+    "rain_prob": 34,
+    "short": "Chance Rain And Snow"
+   },
    "event": null
   },
   "2026-12-16": {
@@ -265,7 +233,11 @@
     "capacity": 9,
     "rate": 0.4444444444444444
    },
-   "wx": null,
+   "wx": {
+    "high": 37,
+    "rain_prob": 22,
+    "short": "Mostly Sunny"
+   },
    "event": null
   },
   "2026-12-17": {
@@ -279,7 +251,11 @@
     "capacity": 9,
     "rate": 0.4444444444444444
    },
-   "wx": null,
+   "wx": {
+    "high": 37,
+    "rain_prob": 31,
+    "short": "Chance Rain And Snow"
+   },
    "event": null
   },
   "2026-12-18": {
@@ -1389,6 +1365,34 @@
    "event": null
   },
   "2027-03-07": {
+   "ref": null,
+   "comp": {
+    "kind": "none",
+    "reason": "no fresh competitor sample within window"
+   },
+   "occ": {
+    "booked": 1,
+    "capacity": 10,
+    "rate": 0.1
+   },
+   "wx": null,
+   "event": null
+  },
+  "2027-03-08": {
+   "ref": null,
+   "comp": {
+    "kind": "none",
+    "reason": "no fresh competitor sample within window"
+   },
+   "occ": {
+    "booked": 1,
+    "capacity": 10,
+    "rate": 0.1
+   },
+   "wx": null,
+   "event": null
+  },
+  "2027-03-09": {
    "ref": null,
    "comp": {
     "kind": "none",
