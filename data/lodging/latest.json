@@ -1,12 +1,12 @@
 {
-  "generated_at_et": "2026-12-16 18:00:44 EST",
+  "generated_at_et": "2026-12-17 06:14:23 EST",
   "property": "The Cedar (Bay View Lodging)",
-  "night": "2026-12-16",
+  "night": "2026-12-17",
   "capacity": 12,
   "revenue_basis": "occupancy basis: guest total (incl. fees & tax) \u00f7 nights; owner stays = $0",
   "tonight": {
-    "date": "2026-12-16",
-    "dow": "Wed",
+    "date": "2026-12-17",
+    "dow": "Thu",
     "occupied": 4,
     "capacity": 12,
     "occupancy_pct": 33,
@@ -22,21 +22,6 @@
   "arrivals_today": [],
   "departures_tomorrow": [],
   "next_7_nights": [
-    {
-      "date": "2026-12-16",
-      "dow": "Wed",
-      "occupied": 4,
-      "capacity": 12,
-      "occupancy_pct": 33,
-      "revenue": 140.11,
-      "adr": 35.03,
-      "by_channel": {
-        "Direct (manual)": {
-          "rooms": 4,
-          "revenue": 140.11
-        }
-      }
-    },
     {
       "date": "2026-12-17",
       "dow": "Thu",
@@ -126,25 +111,44 @@
           "revenue": 140.11
         }
       }
+    },
+    {
+      "date": "2026-12-23",
+      "dow": "Wed",
+      "occupied": 4,
+      "capacity": 12,
+      "occupancy_pct": 33,
+      "revenue": 188.32,
+      "adr": 47.08,
+      "by_channel": {
+        "Direct (manual)": {
+          "rooms": 3,
+          "revenue": 104.04
+        },
+        "Direct (website)": {
+          "rooms": 1,
+          "revenue": 84.28
+        }
+      }
     }
   ],
   "next_7_totals": {
     "room_nights": 28,
     "capacity": 84,
     "occupancy_pct": 33,
-    "revenue": 980.77
+    "revenue": 1028.98
   },
   "month_to_date": {
     "month": "2026-12",
-    "through": "2026-12-16",
-    "room_nights": 72,
-    "capacity": 192,
-    "occupancy_pct": 38,
-    "revenue": 2540.08,
+    "through": "2026-12-17",
+    "room_nights": 76,
+    "capacity": 204,
+    "occupancy_pct": 37,
+    "revenue": 2680.19,
     "by_channel": {
       "Direct (manual)": {
-        "room_nights": 72,
-        "revenue": 2540.08
+        "room_nights": 76,
+        "revenue": 2680.19
       }
     }
   },
