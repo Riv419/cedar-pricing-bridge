@@ -1,5 +1,5 @@
 {
-  "generated_at_et": "2026-12-21 07:18:10 EST",
+  "generated_at_et": "2026-12-21 17:59:17 EST",
   "property": "The Cedar (Bay View Lodging)",
   "night": "2026-12-21",
   "capacity": 12,
@@ -58,8 +58,8 @@
       "occupied": 4,
       "capacity": 12,
       "occupancy_pct": 33,
-      "revenue": 188.32,
-      "adr": 47.08,
+      "revenue": 179.89,
+      "adr": 44.97,
       "by_channel": {
         "Direct (manual)": {
           "rooms": 3,
@@ -67,7 +67,7 @@
         },
         "Direct (website)": {
           "rooms": 1,
-          "revenue": 84.28
+          "revenue": 75.85
         }
       }
     },
@@ -136,7 +136,7 @@
     "room_nights": 20,
     "capacity": 84,
     "occupancy_pct": 24,
-    "revenue": 742.78
+    "revenue": 734.35
   },
   "month_to_date": {
     "month": "2026-12",
