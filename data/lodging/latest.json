@@ -1,12 +1,12 @@
 {
-  "generated_at_et": "2026-12-21 17:59:17 EST",
+  "generated_at_et": "2026-12-22 07:02:44 EST",
   "property": "The Cedar (Bay View Lodging)",
-  "night": "2026-12-21",
+  "night": "2026-12-22",
   "capacity": 12,
   "revenue_basis": "occupancy basis: guest total (incl. fees & tax) \u00f7 nights; owner stays = $0",
   "tonight": {
-    "date": "2026-12-21",
-    "dow": "Mon",
+    "date": "2026-12-22",
+    "dow": "Tue",
     "occupied": 4,
     "capacity": 12,
     "occupancy_pct": 33,
@@ -20,23 +20,20 @@
     }
   },
   "arrivals_today": [],
-  "departures_tomorrow": [],
-  "next_7_nights": [
+  "departures_tomorrow": [
     {
-      "date": "2026-12-21",
-      "dow": "Mon",
-      "occupied": 4,
-      "capacity": 12,
-      "occupancy_pct": 33,
-      "revenue": 140.11,
-      "adr": 35.03,
-      "by_channel": {
-        "Direct (manual)": {
-          "rooms": 4,
-          "revenue": 140.11
-        }
-      }
-    },
+      "room": 8,
+      "room_name": "Fisherman's Lodge",
+      "channel": "Direct (manual)",
+      "nights": 61,
+      "guests": 1,
+      "arrival": "2026-10-23",
+      "departure": "2026-12-23",
+      "total": 2200.0,
+      "per_night": 36.07
+    }
+  ],
+  "next_7_nights": [
     {
       "date": "2026-12-22",
       "dow": "Tue",
@@ -130,25 +127,40 @@
           "revenue": 68.56
         }
       }
+    },
+    {
+      "date": "2026-12-28",
+      "dow": "Mon",
+      "occupied": 2,
+      "capacity": 12,
+      "occupancy_pct": 17,
+      "revenue": 68.56,
+      "adr": 34.28,
+      "by_channel": {
+        "Direct (manual)": {
+          "rooms": 2,
+          "revenue": 68.56
+        }
+      }
     }
   ],
   "next_7_totals": {
-    "room_nights": 20,
+    "room_nights": 18,
     "capacity": 84,
-    "occupancy_pct": 24,
-    "revenue": 734.35
+    "occupancy_pct": 21,
+    "revenue": 662.8
   },
   "month_to_date": {
     "month": "2026-12",
-    "through": "2026-12-21",
-    "room_nights": 92,
-    "capacity": 252,
-    "occupancy_pct": 37,
-    "revenue": 3240.63,
+    "through": "2026-12-22",
+    "room_nights": 96,
+    "capacity": 264,
+    "occupancy_pct": 36,
+    "revenue": 3380.74,
     "by_channel": {
       "Direct (manual)": {
-        "room_nights": 92,
-        "revenue": 3240.63
+        "room_nights": 96,
+        "revenue": 3380.74
       }
     }
   },
