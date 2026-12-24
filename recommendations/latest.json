@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-23T17:54:08.429369Z",
- "run_date": "2026-12-23",
+ "generated_at_utc": "2026-12-24T17:44:39.643276Z",
+ "run_date": "2026-12-24",
  "horizon_days": 90,
  "floor": 109,
  "ceiling": 289,
@@ -14,7 +14,7 @@
  "events_on_calendar": 0,
  "notes": [
   "No new competitor sample today; using stored samples where still fresh.",
-  "Events list is 38 days old \u2014 ignored until a fresh search lands."
+  "Events list is 39 days old \u2014 ignored until a fresh search lands."
  ],
  "counts": {
   "changes": 0,
@@ -22,7 +22,6 @@
   "dates_skipped_no_comps": 90
  },
  "skipped_dates": {
-  "2026-12-23": "no fresh competitor sample within window",
   "2026-12-24": "no fresh competitor sample within window",
   "2026-12-25": "no fresh competitor sample within window",
   "2026-12-26": "no fresh competitor sample within window",
@@ -111,27 +110,10 @@
   "2027-03-19": "no fresh competitor sample within window",
   "2027-03-20": "no fresh competitor sample within window",
   "2027-03-21": "no fresh competitor sample within window",
-  "2027-03-22": "no fresh competitor sample within window"
+  "2027-03-22": "no fresh competitor sample within window",
+  "2027-03-23": "no fresh competitor sample within window"
  },
  "date_info": {
-  "2026-12-23": {
-   "ref": null,
-   "comp": {
-    "kind": "none",
-    "reason": "no fresh competitor sample within window"
-   },
-   "occ": {
-    "booked": 3,
-    "capacity": 8,
-    "rate": 0.375
-   },
-   "wx": {
-    "high": 57,
-    "rain_prob": 100,
-    "short": "Rain"
-   },
-   "event": null
-  },
   "2026-12-24": {
    "ref": null,
    "comp": {
@@ -139,12 +121,12 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 2,
-    "capacity": 8,
-    "rate": 0.25
+    "booked": 3,
+    "capacity": 6,
+    "rate": 0.5
    },
    "wx": {
-    "high": 38,
+    "high": 35,
     "rain_prob": 43,
     "short": "Chance Snow Showers"
    },
@@ -157,14 +139,14 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 2,
-    "capacity": 8,
-    "rate": 0.25
+    "booked": 3,
+    "capacity": 6,
+    "rate": 0.5
    },
    "wx": {
-    "high": 36,
-    "rain_prob": 22,
-    "short": "Slight Chance Snow Showers"
+    "high": 35,
+    "rain_prob": 9,
+    "short": "Partly Sunny"
    },
    "event": null
   },
@@ -175,13 +157,13 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 2,
-    "capacity": 8,
-    "rate": 0.25
+    "booked": 3,
+    "capacity": 6,
+    "rate": 0.5
    },
    "wx": {
-    "high": 43,
-    "rain_prob": 14,
+    "high": 44,
+    "rain_prob": 20,
     "short": "Mostly Cloudy"
    },
    "event": null
@@ -193,14 +175,14 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 2,
-    "capacity": 8,
-    "rate": 0.25
+    "booked": 3,
+    "capacity": 6,
+    "rate": 0.5
    },
    "wx": {
     "high": 39,
-    "rain_prob": 25,
-    "short": "Chance Rain And Snow"
+    "rain_prob": 45,
+    "short": "Chance Light Rain"
    },
    "event": null
   },
@@ -211,14 +193,14 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 2,
+    "booked": 3,
     "capacity": 9,
-    "rate": 0.2222222222222222
+    "rate": 0.3333333333333333
    },
    "wx": {
-    "high": 37,
-    "rain_prob": 8,
-    "short": "Partly Sunny"
+    "high": 39,
+    "rain_prob": 5,
+    "short": "Mostly Sunny"
    },
    "event": null
   },
@@ -229,14 +211,14 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 2,
+    "booked": 3,
     "capacity": 9,
-    "rate": 0.2222222222222222
+    "rate": 0.3333333333333333
    },
    "wx": {
-    "high": 35,
-    "rain_prob": 8,
-    "short": "Partly Sunny"
+    "high": 37,
+    "rain_prob": 7,
+    "short": "Mostly Cloudy"
    },
    "event": null
   },
@@ -247,11 +229,15 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 2,
+    "booked": 3,
     "capacity": 9,
-    "rate": 0.2222222222222222
+    "rate": 0.3333333333333333
    },
-   "wx": null,
+   "wx": {
+    "high": 35,
+    "rain_prob": 3,
+    "short": "Partly Sunny"
+   },
    "event": null
   },
   "2026-12-31": {
@@ -261,9 +247,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 9,
-    "rate": 0.1111111111111111
+    "rate": 0.2222222222222222
    },
    "wx": null,
    "event": null
@@ -275,9 +261,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 9,
-    "rate": 0.1111111111111111
+    "rate": 0.2222222222222222
    },
    "wx": null,
    "event": null
@@ -289,9 +275,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -303,9 +289,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -317,9 +303,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -331,9 +317,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -345,9 +331,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -359,9 +345,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -373,9 +359,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -387,9 +373,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -401,9 +387,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -415,9 +401,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -429,9 +415,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -443,9 +429,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -457,9 +443,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -471,9 +457,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -485,9 +471,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -499,9 +485,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -513,9 +499,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -527,9 +513,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -541,9 +527,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -555,9 +541,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -569,9 +555,9 @@
     "reason": "no fresh competitor sample within window"
    },
    "occ": {
-    "booked": 1,
+    "booked": 2,
     "capacity": 10,
-    "rate": 0.1
+    "rate": 0.2
    },
    "wx": null,
    "event": null
@@ -1389,6 +1375,20 @@
    "event": null
   },
   "2027-03-22": {
+   "ref": null,
+   "comp": {
+    "kind": "none",
+    "reason": "no fresh competitor sample within window"
+   },
+   "occ": {
+    "booked": 1,
+    "capacity": 10,
+    "rate": 0.1
+   },
+   "wx": null,
+   "event": null
+  },
+  "2027-03-23": {
    "ref": null,
    "comp": {
     "kind": "none",
