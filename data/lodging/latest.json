@@ -1,12 +1,12 @@
 {
-  "generated_at_et": "2026-12-25 16:17:10 EST",
+  "generated_at_et": "2026-12-26 06:14:47 EST",
   "property": "The Cedar (Bay View Lodging)",
-  "night": "2026-12-25",
+  "night": "2026-12-26",
   "capacity": 12,
   "revenue_basis": "occupancy basis: guest total (incl. fees & tax) \u00f7 nights; owner stays = $0",
   "tonight": {
-    "date": "2026-12-25",
-    "dow": "Fri",
+    "date": "2026-12-26",
+    "dow": "Sat",
     "occupied": 3,
     "capacity": 12,
     "occupancy_pct": 25,
@@ -22,21 +22,6 @@
   "arrivals_today": [],
   "departures_tomorrow": [],
   "next_7_nights": [
-    {
-      "date": "2026-12-25",
-      "dow": "Fri",
-      "occupied": 3,
-      "capacity": 12,
-      "occupancy_pct": 25,
-      "revenue": 92.47,
-      "adr": 30.82,
-      "by_channel": {
-        "Direct (manual)": {
-          "rooms": 3,
-          "revenue": 92.47
-        }
-      }
-    },
     {
       "date": "2026-12-26",
       "dow": "Sat",
@@ -126,25 +111,40 @@
           "revenue": 60.33
         }
       }
+    },
+    {
+      "date": "2027-01-01",
+      "dow": "Fri",
+      "occupied": 2,
+      "capacity": 12,
+      "occupancy_pct": 17,
+      "revenue": 60.33,
+      "adr": 30.16,
+      "by_channel": {
+        "Direct (manual)": {
+          "rooms": 2,
+          "revenue": 60.33
+        }
+      }
     }
   ],
   "next_7_totals": {
-    "room_nights": 20,
+    "room_nights": 19,
     "capacity": 84,
-    "occupancy_pct": 24,
-    "revenue": 615.15
+    "occupancy_pct": 23,
+    "revenue": 583.01
   },
   "month_to_date": {
     "month": "2026-12",
-    "through": "2026-12-25",
-    "room_nights": 106,
-    "capacity": 300,
+    "through": "2026-12-26",
+    "room_nights": 109,
+    "capacity": 312,
     "occupancy_pct": 35,
-    "revenue": 3426.11,
+    "revenue": 3518.58,
     "by_channel": {
       "Direct (manual)": {
-        "room_nights": 106,
-        "revenue": 3426.11
+        "room_nights": 109,
+        "revenue": 3518.58
       }
     }
   },
