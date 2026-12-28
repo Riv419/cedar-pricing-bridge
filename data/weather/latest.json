@@ -1,40 +1,40 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "forecast": {
-  "2026-12-27": {
-   "high": 40,
-   "rain_prob": 55,
-   "short": "Chance Light Rain"
-  },
   "2026-12-28": {
-   "high": 40,
-   "rain_prob": 6,
-   "short": "Partly Sunny"
-  },
-  "2026-12-29": {
-   "high": 39,
-   "rain_prob": 4,
-   "short": "Mostly Cloudy"
-  },
-  "2026-12-30": {
    "high": 40,
    "rain_prob": 0,
    "short": "Sunny"
   },
+  "2026-12-29": {
+   "high": 39,
+   "rain_prob": 0,
+   "short": "Mostly Cloudy"
+  },
+  "2026-12-30": {
+   "high": 38,
+   "rain_prob": 0,
+   "short": "Mostly Sunny"
+  },
   "2026-12-31": {
-   "high": 42,
-   "rain_prob": 7,
+   "high": 41,
+   "rain_prob": 15,
    "short": "Mostly Sunny"
   },
   "2027-01-01": {
    "high": 40,
-   "rain_prob": 9,
-   "short": "Partly Sunny"
+   "rain_prob": 26,
+   "short": "Chance Rain And Snow"
   },
   "2027-01-02": {
-   "high": 41,
-   "rain_prob": 5,
+   "high": 38,
+   "rain_prob": 8,
    "short": "Partly Sunny"
+  },
+  "2027-01-03": {
+   "high": 40,
+   "rain_prob": 12,
+   "short": "Mostly Sunny"
   }
  }
 }
