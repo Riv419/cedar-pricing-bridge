@@ -1,12 +1,12 @@
 {
-  "generated_at_et": "2026-12-27 15:37:50 EST",
+  "generated_at_et": "2026-12-28 08:39:34 EST",
   "property": "The Cedar (Bay View Lodging)",
-  "night": "2026-12-27",
+  "night": "2026-12-28",
   "capacity": 12,
   "revenue_basis": "occupancy basis: guest total (incl. fees & tax) \u00f7 nights; owner stays = $0",
   "tonight": {
-    "date": "2026-12-27",
-    "dow": "Sun",
+    "date": "2026-12-28",
+    "dow": "Mon",
     "occupied": 3,
     "capacity": 12,
     "occupancy_pct": 25,
@@ -22,21 +22,6 @@
   "arrivals_today": [],
   "departures_tomorrow": [],
   "next_7_nights": [
-    {
-      "date": "2026-12-27",
-      "dow": "Sun",
-      "occupied": 3,
-      "capacity": 12,
-      "occupancy_pct": 25,
-      "revenue": 92.47,
-      "adr": 30.82,
-      "by_channel": {
-        "Direct (manual)": {
-          "rooms": 3,
-          "revenue": 92.47
-        }
-      }
-    },
     {
       "date": "2026-12-28",
       "dow": "Mon",
@@ -126,25 +111,40 @@
           "revenue": 60.33
         }
       }
+    },
+    {
+      "date": "2027-01-03",
+      "dow": "Sun",
+      "occupied": 2,
+      "capacity": 12,
+      "occupancy_pct": 17,
+      "revenue": 60.33,
+      "adr": 30.16,
+      "by_channel": {
+        "Direct (manual)": {
+          "rooms": 2,
+          "revenue": 60.33
+        }
+      }
     }
   ],
   "next_7_totals": {
-    "room_nights": 18,
+    "room_nights": 17,
     "capacity": 84,
-    "occupancy_pct": 21,
-    "revenue": 550.87
+    "occupancy_pct": 20,
+    "revenue": 518.73
   },
   "month_to_date": {
     "month": "2026-12",
-    "through": "2026-12-27",
-    "room_nights": 112,
-    "capacity": 324,
-    "occupancy_pct": 35,
-    "revenue": 3611.05,
+    "through": "2026-12-28",
+    "room_nights": 115,
+    "capacity": 336,
+    "occupancy_pct": 34,
+    "revenue": 3703.52,
     "by_channel": {
       "Direct (manual)": {
-        "room_nights": 112,
-        "revenue": 3611.05
+        "room_nights": 115,
+        "revenue": 3703.52
       }
     }
   },
