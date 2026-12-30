@@ -1,54 +1,51 @@
 {
-  "generated_at_et": "2026-12-29 17:11:45 EST",
+  "generated_at_et": "2026-12-30 07:13:52 EST",
   "property": "The Cedar (Bay View Lodging)",
-  "night": "2026-12-29",
+  "night": "2026-12-30",
   "capacity": 12,
   "revenue_basis": "occupancy basis: guest total (incl. fees & tax) \u00f7 nights; owner stays = $0",
   "tonight": {
-    "date": "2026-12-29",
-    "dow": "Tue",
+    "date": "2026-12-30",
+    "dow": "Wed",
     "occupied": 4,
     "capacity": 12,
     "occupancy_pct": 33,
-    "revenue": 120.03,
-    "adr": 30.01,
+    "revenue": 122.57,
+    "adr": 30.64,
     "by_channel": {
       "Direct (manual)": {
         "rooms": 4,
-        "revenue": 120.03
+        "revenue": 122.57
       }
     }
   },
   "arrivals_today": [],
-  "departures_tomorrow": [],
-  "next_7_nights": [
+  "departures_tomorrow": [
     {
-      "date": "2026-12-29",
-      "dow": "Tue",
-      "occupied": 4,
-      "capacity": 12,
-      "occupancy_pct": 33,
-      "revenue": 120.03,
-      "adr": 30.01,
-      "by_channel": {
-        "Direct (manual)": {
-          "rooms": 4,
-          "revenue": 120.03
-        }
-      }
-    },
+      "room": 1,
+      "room_name": "Vinyl Lounge",
+      "channel": "Direct (manual)",
+      "nights": 56,
+      "guests": 1,
+      "arrival": "2026-11-05",
+      "departure": "2026-12-31",
+      "total": 1800.0,
+      "per_night": 32.14
+    }
+  ],
+  "next_7_nights": [
     {
       "date": "2026-12-30",
       "dow": "Wed",
       "occupied": 4,
       "capacity": 12,
       "occupancy_pct": 33,
-      "revenue": 120.03,
-      "adr": 30.01,
+      "revenue": 122.57,
+      "adr": 30.64,
       "by_channel": {
         "Direct (manual)": {
           "rooms": 4,
-          "revenue": 120.03
+          "revenue": 122.57
         }
       }
     },
@@ -58,12 +55,12 @@
       "occupied": 3,
       "capacity": 12,
       "occupancy_pct": 25,
-      "revenue": 87.89,
-      "adr": 29.3,
+      "revenue": 90.43,
+      "adr": 30.14,
       "by_channel": {
         "Direct (manual)": {
           "rooms": 3,
-          "revenue": 87.89
+          "revenue": 90.43
         }
       }
     },
@@ -73,12 +70,12 @@
       "occupied": 3,
       "capacity": 12,
       "occupancy_pct": 25,
-      "revenue": 87.89,
-      "adr": 29.3,
+      "revenue": 90.43,
+      "adr": 30.14,
       "by_channel": {
         "Direct (manual)": {
           "rooms": 3,
-          "revenue": 87.89
+          "revenue": 90.43
         }
       }
     },
@@ -88,12 +85,12 @@
       "occupied": 3,
       "capacity": 12,
       "occupancy_pct": 25,
-      "revenue": 87.89,
-      "adr": 29.3,
+      "revenue": 90.43,
+      "adr": 30.14,
       "by_channel": {
         "Direct (manual)": {
           "rooms": 3,
-          "revenue": 87.89
+          "revenue": 90.43
         }
       }
     },
@@ -103,12 +100,12 @@
       "occupied": 3,
       "capacity": 12,
       "occupancy_pct": 25,
-      "revenue": 87.89,
-      "adr": 29.3,
+      "revenue": 90.43,
+      "adr": 30.14,
       "by_channel": {
         "Direct (manual)": {
           "rooms": 3,
-          "revenue": 87.89
+          "revenue": 90.43
         }
       }
     },
@@ -118,33 +115,48 @@
       "occupied": 3,
       "capacity": 12,
       "occupancy_pct": 25,
-      "revenue": 87.89,
-      "adr": 29.3,
+      "revenue": 90.43,
+      "adr": 30.14,
       "by_channel": {
         "Direct (manual)": {
           "rooms": 3,
-          "revenue": 87.89
+          "revenue": 90.43
+        }
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "dow": "Tue",
+      "occupied": 3,
+      "capacity": 12,
+      "occupancy_pct": 25,
+      "revenue": 90.43,
+      "adr": 30.14,
+      "by_channel": {
+        "Direct (manual)": {
+          "rooms": 3,
+          "revenue": 90.43
         }
       }
     }
   ],
   "next_7_totals": {
-    "room_nights": 23,
+    "room_nights": 22,
     "capacity": 84,
-    "occupancy_pct": 27,
-    "revenue": 679.51
+    "occupancy_pct": 26,
+    "revenue": 665.15
   },
   "month_to_date": {
     "month": "2026-12",
-    "through": "2026-12-29",
-    "room_nights": 120,
-    "capacity": 348,
+    "through": "2026-12-30",
+    "room_nights": 124,
+    "capacity": 360,
     "occupancy_pct": 34,
-    "revenue": 3767.68,
+    "revenue": 3963.91,
     "by_channel": {
       "Direct (manual)": {
-        "room_nights": 120,
-        "revenue": 3767.68
+        "room_nights": 124,
+        "revenue": 3963.91
       }
     }
   },
