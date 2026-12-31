@@ -1,5 +1,5 @@
 {
-  "generated_at_et": "2026-12-31 07:41:23 EST",
+  "generated_at_et": "2026-12-31 16:50:57 EST",
   "property": "The Cedar (Bay View Lodging)",
   "night": "2026-12-31",
   "capacity": 12,
@@ -7,33 +7,45 @@
   "tonight": {
     "date": "2026-12-31",
     "dow": "Thu",
-    "occupied": 3,
+    "occupied": 4,
     "capacity": 12,
-    "occupancy_pct": 25,
-    "revenue": 90.43,
-    "adr": 30.14,
+    "occupancy_pct": 33,
+    "revenue": 122.01,
+    "adr": 30.5,
     "by_channel": {
       "Direct (manual)": {
-        "rooms": 3,
-        "revenue": 90.43
+        "rooms": 4,
+        "revenue": 122.01
       }
     }
   },
   "arrivals_today": [],
-  "departures_tomorrow": [],
+  "departures_tomorrow": [
+    {
+      "room": 1,
+      "room_name": "Vinyl Lounge",
+      "channel": "Direct (manual)",
+      "nights": 57,
+      "guests": 1,
+      "arrival": "2026-11-05",
+      "departure": "2027-01-01",
+      "total": 1800.0,
+      "per_night": 31.58
+    }
+  ],
   "next_7_nights": [
     {
       "date": "2026-12-31",
       "dow": "Thu",
-      "occupied": 3,
+      "occupied": 4,
       "capacity": 12,
-      "occupancy_pct": 25,
-      "revenue": 90.43,
-      "adr": 30.14,
+      "occupancy_pct": 33,
+      "revenue": 122.01,
+      "adr": 30.5,
       "by_channel": {
         "Direct (manual)": {
-          "rooms": 3,
-          "revenue": 90.43
+          "rooms": 4,
+          "revenue": 122.01
         }
       }
     },
@@ -129,22 +141,22 @@
     }
   ],
   "next_7_totals": {
-    "room_nights": 21,
+    "room_nights": 22,
     "capacity": 84,
-    "occupancy_pct": 25,
-    "revenue": 633.01
+    "occupancy_pct": 26,
+    "revenue": 664.59
   },
   "month_to_date": {
     "month": "2026-12",
     "through": "2026-12-31",
-    "room_nights": 127,
+    "room_nights": 128,
     "capacity": 372,
     "occupancy_pct": 34,
-    "revenue": 4054.34,
+    "revenue": 4069.12,
     "by_channel": {
       "Direct (manual)": {
-        "room_nights": 127,
-        "revenue": 4054.34
+        "room_nights": 128,
+        "revenue": 4069.12
       }
     }
   },
