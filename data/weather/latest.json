@@ -1,18 +1,13 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "forecast": {
-  "2026-12-31": {
-   "high": 41,
-   "rain_prob": 1,
-   "short": "Partly Sunny"
-  },
   "2027-01-01": {
    "high": 42,
-   "rain_prob": 4,
-   "short": "Mostly Sunny"
+   "rain_prob": 10,
+   "short": "Mostly Cloudy"
   },
   "2027-01-02": {
-   "high": 39,
+   "high": 38,
    "rain_prob": 0,
    "short": "Partly Sunny"
   },
@@ -23,18 +18,23 @@
   },
   "2027-01-04": {
    "high": 46,
-   "rain_prob": 19,
-   "short": "Mostly Sunny then Slight Chance Light Rain"
+   "rain_prob": 9,
+   "short": "Partly Sunny"
   },
   "2027-01-05": {
-   "high": 49,
-   "rain_prob": 37,
-   "short": "Chance Light Rain"
+   "high": 48,
+   "rain_prob": 38,
+   "short": "Slight Chance Light Rain"
   },
   "2027-01-06": {
-   "high": 48,
-   "rain_prob": 35,
+   "high": 50,
+   "rain_prob": 38,
    "short": "Chance Light Rain"
+  },
+  "2027-01-07": {
+   "high": 50,
+   "rain_prob": 16,
+   "short": "Mostly Cloudy"
   }
  }
 }
